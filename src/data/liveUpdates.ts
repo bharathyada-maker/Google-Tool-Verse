@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-03T14:00:46.435Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-04T09:21:19.532Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-gemini-mx8rxpom-f49t",
+    "toolId": "gemini",
+    "toolName": "Gemini",
+    "category": "AI & ML",
+    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+    "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrat",
+    "pubDate": "2026-12-04",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+    "isRecent": true
+  },
   {
     "id": "up-vertex-ai-mwvgk5ni-6b5w",
     "toolId": "vertex-ai",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-10-28",
     "badge": "Feature Drop",
     "officialUrl": "https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/",
-    "isRecent": true
-  },
-  {
-    "id": "up-google-workspace-mvpjuigl-t61i",
-    "toolId": "google-workspace",
-    "toolName": "Google Workspace",
-    "category": "AI & ML",
-    "title": "Preview, edit, and collaborate on markdown (.md) files natively in Google Docs and Drive",
-    "summary": "Google Workspace now offers native support for Markdown (.md) files, allowing developers and AI agents to seamlessly collaborate on documentation directly in Google Docs without ma",
-    "pubDate": "2026-10-26",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/preview-edit-and-collaborate-on-markdown-md-files-natively-in-google-docs-and-drive/",
     "isRecent": true
   }
 ];
