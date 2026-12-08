@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-08T05:51:28.778Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-08T17:21:21.978Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-gemini-mxeyuggg-3ws3",
+    "toolId": "gemini",
+    "toolName": "Gemini",
+    "category": "AI & ML",
+    "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+    "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines th",
+    "pubDate": "2026-12-08",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+    "isRecent": true
+  },
   {
     "id": "up-gemini-mx8rxpom-f49t",
     "toolId": "gemini",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-03",
     "badge": "Feature Drop",
     "officialUrl": "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/",
-    "isRecent": true
-  },
-  {
-    "id": "up-google-ai-studio-mvsno0xu-lh9w",
-    "toolId": "google-ai-studio",
-    "toolName": "Google Ai Studio",
-    "category": "AI & ML",
-    "title": "Hill-Climbing Agent Quality with Agents CLI Evaluation",
-    "summary": "This post walks through the Agents CLI evaluation loop for systematically improving agent performance through continuous testing and grading. It demonstrates how to catch prompt re",
-    "pubDate": "2026-10-28",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/",
     "isRecent": true
   }
 ];
