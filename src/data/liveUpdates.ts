@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-08T17:21:21.978Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-09T02:58:49.699Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-gemini-mxfjh2vs-5r03",
+    "toolId": "gemini",
+    "toolName": "Gemini",
+    "category": "AI & ML",
+    "title": "Bringing Health AI to the Edge with MedGemma 2",
+    "summary": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 G",
+    "pubDate": "2026-12-09",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+    "isRecent": true
+  },
   {
     "id": "up-gemini-mxeyuggg-3ws3",
     "toolId": "gemini",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-09-14",
     "badge": "Feature Drop",
     "officialUrl": "https://firebase.blog/posts/2026/09/firebase-spend-caps",
-    "isRecent": true
-  },
-  {
-    "id": "up-gemini-mw19sikr-i1pa",
-    "toolId": "gemini",
-    "toolName": "Gemini",
-    "category": "AI & ML",
-    "title": "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels",
-    "summary": "Per-token API prices keep falling, yet engineering bills for autonomous coding agents keep climbing....",
-    "pubDate": "2026-11-03",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/",
     "isRecent": true
   }
 ];
