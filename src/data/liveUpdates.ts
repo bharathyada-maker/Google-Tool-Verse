@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-14T02:48:38.486Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-14T23:44:32.151Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-google-ai-studio-mxnx6bxq-tvod",
+    "toolId": "google-ai-studio",
+    "toolName": "Google Ai Studio",
+    "category": "AI & ML",
+    "title": "Tuning evaluation metrics to your agent's domain",
+    "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain ru",
+    "pubDate": "2026-12-14",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+    "isRecent": true
+  },
   {
     "id": "up-gemini-mxfjh2vs-5r03",
     "toolId": "gemini",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-10",
     "badge": "Feature Drop",
     "officialUrl": "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/",
-    "isRecent": true
-  },
-  {
-    "id": "up-gemini-mw1kjv1r-eyao",
-    "toolId": "gemini",
-    "toolName": "Gemini",
-    "category": "Cloud",
-    "title": "Introducing Firebase spend caps",
-    "summary": "Spend caps are designed to act as a circuit breaker for services like the Gemini API and Cloud Functions, reducing the risk of a financial surprise from a simple coding error or an",
-    "pubDate": "2026-09-14",
-    "badge": "Feature Drop",
-    "officialUrl": "https://firebase.blog/posts/2026/09/firebase-spend-caps",
     "isRecent": true
   }
 ];
