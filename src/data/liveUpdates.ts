@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-15T17:22:37.525Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-16T08:12:46.752Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-google-ai-studio-mxpursb0-ow7i",
+    "toolId": "google-ai-studio",
+    "toolName": "Google Ai Studio",
+    "category": "AI & ML",
+    "title": "Google AI Studio: Publish more, see your data, track usage",
+    "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monito",
+    "pubDate": "2026-12-16",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+    "isRecent": true
+  },
   {
     "id": "up-google-ai-studio-mxnx6bxq-tvod",
     "toolId": "google-ai-studio",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-10",
     "badge": "Feature Drop",
     "officialUrl": "https://firebase.blog/posts/2026/11/firebase-skills-for-google-analytics",
-    "isRecent": true
-  },
-  {
-    "id": "up-gemini-mw9zbsjy-vf63",
-    "toolId": "gemini",
-    "toolName": "Gemini",
-    "category": "AI & ML",
-    "title": "From prompt to app: Build with Google Maps in AI Studio",
-    "summary": "Developers can now build applications powered by Google Maps Platform directly within Google AI Studio by prompting Gemini with real-world geospatial concepts. The integration elim",
-    "pubDate": "2026-11-10",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/",
     "isRecent": true
   }
 ];
