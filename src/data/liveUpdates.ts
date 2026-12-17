@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-17T03:45:28.890Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-17T11:59:59.371Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-firebase-mxribu6j-h4kh",
+    "toolId": "firebase",
+    "toolName": "Firebase",
+    "category": "Cloud",
+    "title": "Introducing Firebase agent skills for Google Analytics",
+    "summary": "Developers can equip coding agents with specialized Firebase skills to seamlessly initialize Google Analytics and instrument screenviews across modern UI frameworks.",
+    "pubDate": "2026-11-10",
+    "badge": "Feature Drop",
+    "officialUrl": "https://firebase.blog/posts/2026/11/firebase-skills-for-google-analytics",
+    "isRecent": true
+  },
   {
     "id": "up-gemini-mxr0nw1o-782h",
     "toolId": "gemini",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-17",
     "badge": "Feature Drop",
     "officialUrl": "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/",
-    "isRecent": true
-  },
-  {
-    "id": "up-gemini-mwe5d75o-2rz3",
-    "toolId": "gemini",
-    "toolName": "Gemini",
-    "category": "AI & ML",
-    "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
-    "summary": "How pairing Go's surviving compiler bounds-check traps with Gemini 4 Argon and the Z3 constraint solver catches latent out-of-bounds panics in Go code and uncovers a slice-capacity",
-    "pubDate": "2026-11-12",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
     "isRecent": true
   }
 ];
