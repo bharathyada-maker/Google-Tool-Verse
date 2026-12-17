@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-17T17:44:00.939Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-17T21:35:26.797Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-gemini-mxs2vvjv-hkze",
+    "toolId": "gemini",
+    "toolName": "Gemini",
+    "category": "AI & ML",
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "summary": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available o",
+    "pubDate": "2026-12-17",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "isRecent": true
+  },
   {
     "id": "up-gemini-mxrum92p-3yyp",
     "toolId": "gemini",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-18",
     "badge": "Feature Drop",
     "officialUrl": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
-    "isRecent": true
-  },
-  {
-    "id": "up-google-ai-studio-mwld4i35-ht32",
-    "toolId": "google-ai-studio",
-    "toolName": "Google Ai Studio",
-    "category": "Cloud",
-    "title": "Build full-stack Android apps with AI features using Google AI Studio and Firebase",
-    "summary": "Official update published on Firebase Blog.",
-    "pubDate": "2026-11-17",
-    "badge": "Feature Drop",
-    "officialUrl": "https://firebase.blog/posts/2026/11/full-stack-android-apps-ai-studio-integration",
     "isRecent": true
   }
 ];
