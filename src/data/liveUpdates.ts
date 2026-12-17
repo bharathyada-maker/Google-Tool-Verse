@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-17T11:59:59.371Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-17T17:44:00.939Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-gemini-mxrum92p-3yyp",
+    "toolId": "gemini",
+    "toolName": "Gemini",
+    "category": "AI & ML",
+    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+    "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators ",
+    "pubDate": "2026-12-17",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+    "isRecent": true
+  },
   {
     "id": "up-firebase-mxribu6j-h4kh",
     "toolId": "firebase",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-17",
     "badge": "Feature Drop",
     "officialUrl": "https://firebase.blog/posts/2026/11/full-stack-android-apps-ai-studio-integration",
-    "isRecent": true
-  },
-  {
-    "id": "up-gemini-mwk02376-nfng",
-    "toolId": "gemini",
-    "toolName": "Gemini",
-    "category": "AI & ML",
-    "title": "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection",
-    "summary": "This guide walks developers through setting up Agent Anomaly Detection on the Gemini Enterprise Agent Platform to monitor AI agent telemetry and catch behavioral risks. It demonstr",
-    "pubDate": "2026-11-17",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/",
     "isRecent": true
   }
 ];
