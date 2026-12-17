@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-16T20:30:38.704Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-17T03:45:28.890Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-gemini-mxr0nw1o-782h",
+    "toolId": "gemini",
+    "toolName": "Gemini",
+    "category": "AI & ML",
+    "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+    "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now ",
+    "pubDate": "2026-12-17",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+    "isRecent": true
+  },
   {
     "id": "up-google-ai-studio-mxpursb0-ow7i",
     "toolId": "google-ai-studio",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-12",
     "badge": "Feature Drop",
     "officialUrl": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
-    "isRecent": true
-  },
-  {
-    "id": "up-firebase-mwb9t0cm-u0pi",
-    "toolId": "firebase",
-    "toolName": "Firebase",
-    "category": "Cloud",
-    "title": "Introducing Firebase agent skills for Google Analytics",
-    "summary": "Developers can equip coding agents with specialized Firebase skills to seamlessly initialize Google Analytics and instrument screenviews across modern UI frameworks.",
-    "pubDate": "2026-11-10",
-    "badge": "Feature Drop",
-    "officialUrl": "https://firebase.blog/posts/2026/11/firebase-skills-for-google-analytics",
     "isRecent": true
   }
 ];
