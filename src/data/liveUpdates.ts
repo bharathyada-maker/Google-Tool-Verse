@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-18T17:00:14.629Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-18T21:23:50.530Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-gemini-mxthwswq-qsdi",
+    "toolId": "gemini",
+    "toolName": "Gemini",
+    "category": "AI & ML",
+    "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics w",
+    "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analyti",
+    "pubDate": "2026-12-18",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+    "isRecent": true
+  },
   {
     "id": "up-gemini-mxt8ht8q-hrdc",
     "toolId": "gemini",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-19",
     "badge": "Feature Drop",
     "officialUrl": "https://firebase.blog/posts/2026/11/crashlytics-web-public-preview",
-    "isRecent": true
-  },
-  {
-    "id": "up-firebase-mwmrk8k9-0f5l",
-    "toolId": "firebase",
-    "toolName": "Firebase",
-    "category": "Cloud",
-    "title": "Google Analytics for Firebase iOS SDK outage on September 28, 2026",
-    "summary": "Google&apos;s response to the Firebase iOS SDK outage on September 28, 2026.",
-    "pubDate": "2026-10-02",
-    "badge": "Feature Drop",
-    "officialUrl": "https://firebase.blog/posts/2026/10/firebase-analytics-outage",
     "isRecent": true
   }
 ];
