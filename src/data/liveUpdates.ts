@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-18T11:43:03.322Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-18T17:00:14.629Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-gemini-mxt8ht8q-hrdc",
+    "toolId": "gemini",
+    "toolName": "Gemini",
+    "category": "AI & ML",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+    "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster w",
+    "pubDate": "2026-12-18",
+    "badge": "Feature Drop",
+    "officialUrl": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "isRecent": true
+  },
   {
     "id": "up-firebase-mxsef8o3-b3pn",
     "toolId": "firebase",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-10-02",
     "badge": "Feature Drop",
     "officialUrl": "https://firebase.blog/posts/2026/10/firebase-analytics-outage",
-    "isRecent": true
-  },
-  {
-    "id": "up-firebase-mwm8djdk-9knh",
-    "toolId": "firebase",
-    "toolName": "Firebase",
-    "category": "Cloud",
-    "title": "The Firebase plugin is now available in Codex",
-    "summary": "The Firebase agent plugin provides access to Firebase agent skills, the Firebase MCP server, and the Firebase CLI, giving Codex the ability to build Firebase-powered apps with less",
-    "pubDate": "2026-09-28",
-    "badge": "Feature Drop",
-    "officialUrl": "https://firebase.blog/posts/2026/09/firebase-plugin-for-codex",
     "isRecent": true
   }
 ];
