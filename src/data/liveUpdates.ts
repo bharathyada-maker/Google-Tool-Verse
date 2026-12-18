@@ -11,10 +11,34 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-17T21:35:26.797Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-18T02:58:25.827Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-firebase-mxsef8o3-b3pn",
+    "toolId": "firebase",
+    "toolName": "Firebase",
+    "category": "Cloud",
+    "title": "Bringing your MongoDB workloads to Firestore",
+    "summary": "Migrate your MongoDB collections and MQL code to Firestore Enterprise edition with zero rewrites, and use Firebase Client SDKs and Security Rules on the same database.",
+    "pubDate": "2026-12-17",
+    "badge": "Feature Drop",
+    "officialUrl": "https://firebase.blog/posts/2026/12/mongodb-workloads-to-firestore",
+    "isRecent": true
+  },
+  {
+    "id": "up-google-ai-studio-mxsef8o3-a889",
+    "toolId": "google-ai-studio",
+    "toolName": "Google Ai Studio",
+    "category": "Cloud",
+    "title": "Build full-stack Android apps with AI features using Google AI Studio and Firebase",
+    "summary": "Official update published on Firebase Blog.",
+    "pubDate": "2026-11-17",
+    "badge": "Feature Drop",
+    "officialUrl": "https://firebase.blog/posts/2026/11/full-stack-android-apps-ai-studio-integration",
+    "isRecent": true
+  },
   {
     "id": "up-gemini-mxs2vvjv-hkze",
     "toolId": "gemini",
@@ -229,30 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-09-28",
     "badge": "Feature Drop",
     "officialUrl": "https://firebase.blog/posts/2026/09/firebase-plugin-for-codex",
-    "isRecent": true
-  },
-  {
-    "id": "up-gemini-mwld4hwa-fcuq",
-    "toolId": "gemini",
-    "toolName": "Gemini",
-    "category": "AI & ML",
-    "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
-    "summary": "Google's Gemini 4 Hydrogen brings strong spatial and embodied reasoning capabilities to a fast, efficient model built specifically for robotics. To help developers put these capabi",
-    "pubDate": "2026-11-18",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
-    "isRecent": true
-  },
-  {
-    "id": "up-gemini-mwld4hwa-xwc8",
-    "toolId": "gemini",
-    "toolName": "Gemini",
-    "category": "AI & ML",
-    "title": "Build full-stack Android apps with Gemini in Google AI Studio",
-    "summary": "Google AI Studio now lets developers build, test, and ship full-stack Kotlin Android apps from a single prompt—complete with Cloud Firestore, Firebase Authentication, Firebase AI L",
-    "pubDate": "2026-11-18",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
     "isRecent": true
   }
 ];
