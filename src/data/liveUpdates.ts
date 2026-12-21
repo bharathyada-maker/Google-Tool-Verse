@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-21T13:42:39.499Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-21T23:53:15.021Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-firebase-mxxxki6k-fmkb",
+    "toolId": "firebase",
+    "toolName": "Firebase",
+    "category": "Cloud",
+    "title": "Firebase Authentication triggers for 2nd gen Cloud Functions",
+    "summary": "Build and migrate Firebase Auth 2nd gen triggers with onUserCreated and onUserDeleted in Cloud Functions (Node.js and Python) on Eventarc and Cloud Run.",
+    "pubDate": "2026-12-21",
+    "badge": "Feature Drop",
+    "officialUrl": "https://firebase.blog/posts/2026/12/auth-triggers-2nd-gen-functions",
+    "isRecent": true
+  },
   {
     "id": "up-gemini-mxthwswq-qsdi",
     "toolId": "gemini",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-11-19",
     "badge": "Feature Drop",
     "officialUrl": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
-    "isRecent": true
-  },
-  {
-    "id": "up-firebase-mwo7o6x2-zrur",
-    "toolId": "firebase",
-    "toolName": "Firebase",
-    "category": "Cloud",
-    "title": "Crashlytics for web is now in public preview",
-    "summary": "Firebase Crashlytics now supports web apps: JavaScript error monitoring for Next.js, React, and Angular, with stack traces that point to the exact line.",
-    "pubDate": "2026-11-19",
-    "badge": "Feature Drop",
-    "officialUrl": "https://firebase.blog/posts/2026/11/crashlytics-web-public-preview",
     "isRecent": true
   }
 ];
