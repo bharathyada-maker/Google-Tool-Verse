@@ -11,10 +11,22 @@ export interface GoogleLiveUpdate {
   isRecent?: boolean;
 }
 
-export const LAST_SYNCED_TIMESTAMP = '2026-12-21T23:53:15.021Z';
+export const LAST_SYNCED_TIMESTAMP = '2026-12-22T04:40:47.902Z';
 export const SYNC_STATUS: 'ONLINE' | 'SYNCING' | 'MAINTENANCE' = 'ONLINE';
 
 export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
+  {
+    "id": "up-firebase-mxy7ual9-dppb",
+    "toolId": "firebase",
+    "toolName": "Firebase",
+    "category": "Cloud",
+    "title": "Crashlytics for web is now in public preview",
+    "summary": "Firebase Crashlytics now supports web apps: JavaScript error monitoring for Next.js, React, and Angular, with stack traces that point to the exact line.",
+    "pubDate": "2026-11-19",
+    "badge": "Feature Drop",
+    "officialUrl": "https://firebase.blog/posts/2026/11/crashlytics-web-public-preview",
+    "isRecent": true
+  },
   {
     "id": "up-firebase-mxxxki6k-fmkb",
     "toolId": "firebase",
@@ -241,18 +253,6 @@ export const LIVE_UPDATES_DATA: GoogleLiveUpdate[] = [
     "pubDate": "2026-10-08",
     "badge": "Feature Drop",
     "officialUrl": "https://firebase.blog/posts/2026/09/build-ios-app-firebase-antigravity",
-    "isRecent": true
-  },
-  {
-    "id": "up-gemini-mwo7o6io-3tc8",
-    "toolId": "gemini",
-    "toolName": "Gemini",
-    "category": "AI & ML",
-    "title": "Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs",
-    "summary": "This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO",
-    "pubDate": "2026-11-19",
-    "badge": "Feature Drop",
-    "officialUrl": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
     "isRecent": true
   }
 ];
